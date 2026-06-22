@@ -1,0 +1,16 @@
+torch==2.2.2
+torchvision==0.17.2
+torchaudio==2.2.2
+numpy==1.26.4
+timm
+kagglehub
+grad-cam
+opencv-python
+pandas
+scikit-learn
+matplotlib
+pillow
+tqdm
+fastapi
+uvicorn
+python-multipart

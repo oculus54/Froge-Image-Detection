@@ -1,0 +1,22 @@
+# Ignore everything by default
+*
+
+# Allow directories to be traversed
+!**/
+
+# Specifically ignore venv, model, and other system/build folders
+/Include/
+/Lib/
+/Scripts/
+/share/
+/model/
+*.jpg
+*.png
+# Whitelist only the specified file types
+!*.py
+!*.txt
+!.gitattributes
+!.gitignore
+!*.pth
+!*.md
+
